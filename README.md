@@ -1,2 +1,0 @@
-# Control.NPC
-Long
