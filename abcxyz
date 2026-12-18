@@ -1,4 +1,4 @@
--- Obscuranity VM balance v10 v9999.0
+-- Obscuranity VM balance using artificial intelligence v2
 return(function(...)
 if getfunctionhash and debug then pcall(getfunctionhash,debug.info(1,"f")) end
 local loIoo,OO_1l,oO_0O,IOO0lo,o10__,lI11I1l,OO01O,oOoIo,looIo,Il_Oo,ll001,oo_oI,o_0__,oOI10,O1o1_,ol_1I local I00_1,llIlO,oIOO,o1_O0,O_OO,ll0oO,oI0_l,lOO_,loOO0,Ioo_1,Ilol_,lOIO0,II0l,I0OIO,O_IIl,OooOI,OIO1o,oIIo0;looIo={[0x85Be]=0xad8361a1};o10__={[0xBA10]=0x8d31536f}O_OO={[0xEBE7]=0xd3397139}OO_1l={function()end}I00_1=function(llIlO,ll001,I01IlO,...)local oo_oI=loIoo(O_OO[0X1C][18],...)if I01IlO==0X0 then if oo_oI<0x5 then local OooOI,oI0_l,oO_0O,IolOOO=...
